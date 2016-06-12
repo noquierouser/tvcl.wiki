@@ -15,7 +15,7 @@
     
 2. En el cuadro siguiente debe rellenar con los siguientes datos:
 
-    * Lista de URL: http://noquierouser.com/tvcl/listlow.m3u
+    * Lista de URL: http://tvcl.nqu.me/list?q=lo
     * Nombre de lista de reproducción (opcional): Nacionales
     
   ![](images/android/02-url-lista.png)

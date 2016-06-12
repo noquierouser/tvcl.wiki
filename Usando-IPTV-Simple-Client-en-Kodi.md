@@ -22,7 +22,7 @@
     
 6. Configurar el plugin de acuerdo a lo siguiente:
     * General
-        * URL: http://noquierouser.com/tvcl/list.m3u
+        * URL: http://tvcl.nqu.me/list
           
             ![](images/03-general-pvr.jpg)
             
@@ -32,7 +32,7 @@
           
             ![](images/04-prog-pvr.jpg)
             
-    * Logos
+    * Logos (opcional)
         * URL: http://noquierouser.com/tvcl/logos/
           
             ![](images/05-logos-pvr.jpg)
